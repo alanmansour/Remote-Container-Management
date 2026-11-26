@@ -40,6 +40,10 @@ Clients log in with their **email address**. The sample data includes 6 clients,
 
 ### As the logistics company
 
+![Company main menu](company_side.png)
+
+*The company's main menu after logging in as `company`.*
+
 | Area | Actions |
 |---|---|
 | **Clients** | List all clients, filter by client ID or email, and add new clients. The app rejects a new client whose email or phone number is already in use. |
@@ -50,6 +54,10 @@ Clients log in with their **email address**. The sample data includes 6 clients,
 | **History** | Show the full sensor and position history of any container. |
 
 ### As a client
+
+![Client main menu](client_side.png)
+
+*A client's main menu after logging in as `Alan.Mansour@mail.com`.*
 
 | Area | Actions |
 |---|---|
@@ -173,6 +181,8 @@ Model operations return a `ResponseObject` with a code and a message. Codes belo
 ├── container_database.json  ├ Sample data used by the app
 ├── journey_database.json    ┘
 ├── cargo_blue.gif           Main-menu banner image
+├── company_side.png         Screenshot: company main menu
+├── client_side.png          Screenshot: client main menu
 ├── UMLdiagram.png / .ucls   Class diagram (ObjectAid format for .ucls)
 └── .classpath, .project     Eclipse project files
 ```
