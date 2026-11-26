@@ -6,6 +6,8 @@ The **company** registers clients and containers, plans journeys between ports, 
 
 It is built with Java Swing using the Model-View-Controller pattern. Data is stored in local JSON files.
 
+> **Course project:** this solution is part of the main project submitted to pass the course **02160 Agile Object-oriented Software Development** (10 ECTS) at the **Technical University of Denmark (DTU)** in Spring 2021 (F21).
+
 ![UML class diagram](UMLdiagram.png)
 
 ---
